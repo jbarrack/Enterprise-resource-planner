@@ -1,5 +1,6 @@
 import java.awt.desktop.SystemEventListener;
 import java.util.Random;
+import java.util.Scanner;
 
 public class Inheritance {
  public static void main(String[] arg) {
@@ -7,6 +8,5 @@ public class Inheritance {
      int destination_floor;
      int current_floor;
 
-     destination_floor=new Random(System.in)
  }
 }

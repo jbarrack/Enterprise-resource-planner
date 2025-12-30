@@ -2,7 +2,7 @@ import java.io.StringReader;
 import java.util.Scanner;
 
 public class Elevator {
-    private static void main(String[] args) {
+    public static void main(String[] args) {
         int maxFloor = 17;
         int currentFloor, destinationFloor;
 
@@ -10,8 +10,9 @@ public class Elevator {
         Scanner input = new Scanner(System.in);
         destinationFloor =input.nextInt();
 
-        input= new Scanner(System.in);
-        currentFloor=input.nextInt();
+        Scanner input2 = new Scanner(System.in);
+        input2= new Scanner(System.in);
+        currentFloor=input2.nextInt();
 
         if(destinationFloor > maxFloor){
             System.out.println("Destination ouf or Range");
@@ -22,13 +23,11 @@ public class Elevator {
         }
         else {
             System.out.println("You are moving from "+ currentFloor + "to " + destinationFloor);
-
             if(destinationFloor > currentFloor){
                 while (currentFloor < destinationFloor){
                     currentFloor++;
                     System.out.println("You are moving uo to :" + currentFloor);
                 }
-
             }else {
                 while (currentFloor > destinationFloor){
                     currentFloor--;
